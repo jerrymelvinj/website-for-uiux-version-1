@@ -20,7 +20,7 @@ Features:
 - **ⓘ cards**: tap or hover; keyboard accessible (Tab → Enter, Esc to close)
 - **Progress tracking**: saved in the visitor's browser (`localStorage`), no accounts
 - **Design system**: "Studio Multi-Pop" (figma): Geist type, black/white chrome, pill buttons, one pastel block per section
-- **Light/dark mode**: follows the device setting; colour blocks keep black text in both
+- **Light mode only**: white canvas, black ink, whatever the device setting
 - **Accessible**: skip link, visible focus, large tap targets, reduced-motion support
 - **No build step, no dependencies**: plain HTML/CSS/JS
 

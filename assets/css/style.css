@@ -6,6 +6,7 @@
    ========================================================= */
 
 :root {
+  color-scheme: light;
   /* chrome */
   --bg: #ffffff;
   --surface: #ffffff;
@@ -45,21 +46,6 @@
   --measure: 68ch;
 }
 
-/* Dark: the chrome flips to black; colour blocks keep their pastel and black ink */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #000000;
-    --surface: #0d0d0d;
-    --surface-2: #1a1a1a;
-    --ink: #ffffff;
-    --ink-soft: #ffffff;
-    --line: #333333;
-    --line-soft: #222222;
-    --accent: #ffffff;
-    --accent-ink: #000000;
-    --shadow: 0 4px 16px rgba(0, 0, 0, .5);
-  }
-}
 
 /* Anything sitting on a pastel block always uses light-mode ink */
 .callout, .figure, .icard-analogy, .card-tile, .mission > div, .chip-block {
@@ -194,7 +180,6 @@ kbd { font-family: var(--mono); font-size: .85em; border: 1px solid var(--line);
   font-size: clamp(.875rem, 1.4vw, 1.125rem);
   padding: 1.1rem 0; white-space: nowrap; overflow: hidden;
 }
-@media (prefers-color-scheme: dark) { .marquee { border-block: 1px solid var(--line); } }
 
 /* Demo ⓘ card inside the hero block */
 .demo-card {
@@ -355,9 +340,6 @@ kbd { font-family: var(--mono); font-size: .85em; border: 1px solid var(--line);
 }
 .term-btn::after { content: ""; position: absolute; inset: -10px; } /* ≥44px tap target */
 .term-btn:hover, .term-btn[aria-expanded="true"] { background: #000; color: #fff; }
-@media (prefers-color-scheme: dark) {
-  .term-btn:hover, .term-btn[aria-expanded="true"] { background: #fff; color: #000; }
-}
 .callout .term-btn:hover, .callout .term-btn[aria-expanded="true"] { background: #000; color: #fff; }
 .term-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
