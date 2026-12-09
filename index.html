@@ -4,79 +4,102 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open UX School: Learn UI/UX in plain language, for free</title>
-  <meta name="claude:search" content="A free beginner course website that teaches UI and UX design in plain language. Visitors follow an eight-lesson learning path, tap info cards to see what design terms mean, take quick quizzes and search a glossary. Warm, friendly layout with light and dark modes, like an online learning or e-learning site.">
+  <meta name="claude:search" content="A free beginner course website that teaches UI and UX design in plain language. Visitors follow an eight-lesson learning path, tap info cards to see what design terms mean, take quick quizzes and search a glossary. Bold black-and-white layout with pastel colour blocks and pill buttons, like an online learning or e-learning site.">
   <meta name="description" content="A free, beginner-friendly course on UI and UX design. No jargon without explanation: tap any ⓘ to see what a word means.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body data-page="home" data-root="">
 
 <main id="main">
   <section class="hero">
-    <div class="container">
-      <span class="eyebrow">Free · Beginner-friendly · No sign-up</span>
-      <h1>Learn how good digital products are designed, in plain language.</h1>
-      <p class="lead">
-        Every app and website you use was designed by someone. This free course teaches you how they think:
-        the <span data-term="ui">UI</span> you see, the <span data-term="ux">UX</span> you feel, and the
-        process behind both. Whenever we use a design word, tap the small ⓘ next to it to see what it means.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" id="start-btn" href="lessons/01-what-is-ui-ux.html">Start lesson 1 →</a>
-        <a class="btn btn-ghost" href="glossary.html">Browse the glossary</a>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Free course — UI/UX from zero</span>
+        <h1>Design, explained in plain words.</h1>
+        <p class="lead">
+          Every app you use was designed by someone. Learn how they think, from the
+          <span data-term="ui">UI</span> you see to the <span data-term="ux">UX</span> you feel.
+          Stuck on a word? Tap the small ⓘ beside it and the meaning appears right there.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="start-btn" href="lessons/01-what-is-ui-ux.html">Start lesson 1</a>
+          <a class="btn btn-ghost" href="glossary.html">Browse the glossary</a>
+        </div>
+      </div>
+
+      <div class="block block--lilac" aria-label="Example of an ⓘ card">
+        <p class="block-lede">Start with a <span data-term="wireframe">wireframe</span> before you pick colours. Tap the ⓘ to try it.</p>
+        <div class="demo-card" aria-hidden="true">
+          <span class="icard-cat">Design</span>
+          <p class="icard-term">Wireframe</p>
+          <p>A simple black-and-white layout of a screen showing where things go, without colours or final details.</p>
+          <div class="icard-analogy"><strong>Think of it like</strong>A building's blueprint: the rooms and doors, not the paint.</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="container">
-    <div class="mission">
-      <div>
-        <div class="icon" aria-hidden="true">🌱</div>
-        <h3>No experience needed</h3>
-        <p>Written for people who have never heard words like “wireframe” or “persona”. We start from zero.</p>
-      </div>
-      <div>
-        <div class="icon" aria-hidden="true">ⓘ</div>
-        <h3>Every term explained in place</h3>
-        <p>Underlined words have an ⓘ card with a simple meaning and an everyday comparison. No need to leave the page.</p>
-      </div>
-      <div>
-        <div class="icon" aria-hidden="true">🤝</div>
-        <h3>Free, forever</h3>
-        <p>This knowledge was once behind a paywall. Here it's shared openly to grow a community that designs for people.</p>
+  <div class="marquee" aria-hidden="true">
+    <div class="container">Wireframe · Persona · User flow · Prototype · Usability · Accessibility · Visual hierarchy · Design system · Journey map · Heuristic · Affordance</div>
+  </div>
+
+  <section class="container" style="padding-top:6rem">
+    <div class="block block--lime">
+      <span class="eyebrow">How it works</span>
+      <h2 style="margin:0 0 2.5rem;font-size:clamp(2.25rem,5vw,4rem);font-weight:340;max-width:16ch">No jargon left unexplained.</h2>
+      <div class="mission">
+        <div>
+          <div class="step-num">1</div>
+          <h3>Read a short lesson</h3>
+          <p>Eight lessons, about ten minutes each, written for people who have never heard words like “persona”.</p>
+        </div>
+        <div>
+          <div class="step-num">2</div>
+          <h3>Tap the ⓘ</h3>
+          <p>Every design word has a card with a plain meaning and an everyday comparison. No need to leave the page.</p>
+        </div>
+        <div>
+          <div class="step-num">3</div>
+          <h3>Try it on paper</h3>
+          <p>Each lesson ends with a small activity and a one-question quick check. Design is learned by doing.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="container section" id="path">
-    <div class="progress-wrap">
-      <div class="progress-label">
-        <span>Your progress</span>
-        <span id="progress-text"></span>
+  <section class="container section" id="path" style="padding-top:6rem">
+    <div class="path-head">
+      <div>
+        <span class="eyebrow">The learning path — 8 lessons</span>
+        <h2>Ten minutes a day.</h2>
       </div>
-      <div class="progress" role="progressbar" aria-label="Lessons completed" aria-valuemin="0" aria-valuenow="0" aria-valuemax="8">
-        <span id="progress-bar"></span>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Your progress</span>
+          <span id="progress-text"></span>
+        </div>
+        <div class="progress" role="progressbar" aria-label="Lessons completed" aria-valuemin="0" aria-valuenow="0" aria-valuemax="8">
+          <span id="progress-bar"></span>
+        </div>
       </div>
     </div>
-
-    <h2>The learning path</h2>
-    <p class="section-intro">
-      Eight short lessons, best read in order. Each one has a plain-language summary, an everyday
-      comparison, a small activity you can try with just paper, and a one-question quick check.
-      Your progress is saved in this browser only, with no account needed.
-    </p>
     <ol class="path" id="path-list"></ol>
+    <p class="section-intro" style="margin-top:2rem">Best read in order. Your progress is saved in this browser only, with no account needed.</p>
   </section>
 
-  <section class="container section">
-    <h2>How to use this site</h2>
-    <ol class="steps prose">
-      <li><strong>Read a lesson a day.</strong> Each takes about 10 minutes.</li>
-      <li><strong>Tap every ⓘ you're unsure about.</strong> Try it now:
-        <span data-term="wireframe">wireframe</span>. There are no silly questions here.</li>
-      <li><strong>Do the “Try it” activity.</strong> Design is learned by doing, not only by reading.</li>
-      <li><strong>Look at the apps you use differently.</strong> You'll start noticing good and bad design everywhere.</li>
-      <li><strong>Share it.</strong> Send it to one friend who's curious about design.</li>
-    </ol>
+  <section class="container" style="padding-bottom:6rem">
+    <div class="block block--navy" style="text-align:center;padding-block:clamp(3rem,7vw,4.5rem)">
+      <span class="eyebrow" style="color:#fff">Why it's free</span>
+      <h2 style="margin:0 auto 1.5rem;max-width:18ch;font-size:clamp(2.25rem,5vw,4rem);font-weight:340">What I paid to learn, I'm giving away.</h2>
+      <p class="block-lede" style="max-width:36ch;margin:0 auto 2rem">A community that understands design builds kinder, clearer products for everyone.</p>
+      <div class="hero-actions" style="justify-content:center;margin:0">
+        <a class="btn" style="background:#fff;color:#000" href="lessons/01-what-is-ui-ux.html">Start lesson 1</a>
+        <a class="btn" style="color:#fff;border-color:#fff" href="ux-today.html">See what's new in UX</a>
+      </div>
+    </div>
   </section>
 </main>
 

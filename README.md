@@ -19,7 +19,8 @@ has an **ⓘ card** that explains it on the spot, with an everyday comparison.
 Features:
 - **ⓘ cards**: tap or hover; keyboard accessible (Tab → Enter, Esc to close)
 - **Progress tracking**: saved in the visitor's browser (`localStorage`), no accounts
-- **Light/dark mode**: follows the device setting
+- **Design system**: "Studio Multi-Pop" (figma): Geist type, black/white chrome, pill buttons, one pastel block per section
+- **Light/dark mode**: follows the device setting; colour blocks keep black text in both
 - **Accessible**: skip link, visible focus, large tap targets, reduced-motion support
 - **No build step, no dependencies**: plain HTML/CSS/JS
 

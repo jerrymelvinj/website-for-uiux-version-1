@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Visual design basics: Lesson 6, Open UX School</title>
   <meta name="description" content="Visual hierarchy, typography, colour, spacing and grids, explained simply.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body data-page="lesson" data-lesson="06-visual-design" data-root="../">
@@ -16,7 +19,7 @@
     <h1>Visual design basics</h1>
 
     <div class="callout tldr">
-      <div class="callout-title">📌 In one minute</div>
+      <div class="callout-title">In one minute</div>
       <p>Good visual design isn't about decoration. It's about guiding the eye. Five tools do most of the work:
       <strong>hierarchy, typography, colour, spacing</strong> and <strong>alignment</strong>. Use them
       consistently and screens feel calm and easy.</p>
@@ -64,17 +67,18 @@
       A simple, reliable recipe:
     </p>
     <figure class="figure">
-      <div style="display:flex;flex-wrap:wrap;gap:.75rem">
-        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--accent)"></div><small><strong>Primary</strong>: main actions</small></div>
-        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--bg);border:1px solid var(--line)"></div><small><strong>Background</strong>: calm base</small></div>
-        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--ink)"></div><small><strong>Text</strong>: high contrast</small></div>
-        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--good)"></div><small><strong>Success</strong>: done, saved</small></div>
-        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:#c8372d"></div><small><strong>Error</strong>: problems</small></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:.75rem">
+        <div><div style="height:56px;border-radius:8px;background:#000;border:1px solid #e6e6e6"></div><small><strong>Primary</strong>: buttons, text</small></div>
+        <div><div style="height:56px;border-radius:8px;background:#fff;border:1px solid #e6e6e6"></div><small><strong>Canvas</strong>: calm base</small></div>
+        <div><div style="height:56px;border-radius:8px;background:#dceeb1;border:1px solid #e6e6e6"></div><small><strong>Lime</strong>: how it works</small></div>
+        <div><div style="height:56px;border-radius:8px;background:#c5b0f4;border:1px solid #e6e6e6"></div><small><strong>Lilac</strong>: examples</small></div>
+        <div><div style="height:56px;border-radius:8px;background:#f4ecd6;border:1px solid #e6e6e6"></div><small><strong>Cream</strong>: summaries</small></div>
+        <div><div style="height:56px;border-radius:8px;background:#1f1d3d;border:1px solid #e6e6e6"></div><small><strong>Navy</strong>: key moments</small></div>
       </div>
-      <figcaption>This site's own palette. Each colour has one clear purpose.</figcaption>
+      <figcaption>This site's own palette: black and white for the frame, one pastel block per section, each with one job.</figcaption>
     </figure>
     <p>
-      Make sure text has enough <span data-term="contrast">contrast</span> with its background. Light grey text
+      Notice there's no grey text on this site: importance is shown with size and boldness instead. Make sure text has enough <span data-term="contrast">contrast</span> with its background. Light grey text
       on white may look elegant, but many people can't read it, especially outdoors on a phone.
     </p>
     <p>
@@ -90,7 +94,7 @@
       called <span data-term="proximity">proximity</span>.
     </p>
     <div class="callout analogy">
-      <div class="callout-title">🎵 Think of it like this</div>
+      <div class="callout-title">Think of it like this</div>
       <p>White space is like the pauses in music. Without pauses, there's no rhythm, just noise.</p>
     </div>
 
@@ -111,7 +115,7 @@
     </p>
 
     <div class="callout try">
-      <div class="callout-title">✏️ Try it: the squint test (5 minutes)</div>
+      <div class="callout-title">Try it: the squint test (5 minutes)</div>
       <p>Open any website or app, hold your phone at arm's length and <strong>squint</strong> until it's blurry.</p>
       <ul>
         <li>What stands out first? Is it the most important thing?</li>

@@ -22,6 +22,8 @@
   const page = body.dataset.page || "";
   const LESSONS = T.lessons || [];
   const STORE_KEY = "openux-progress-v1";
+  // One pastel block per lesson card (Studio Multi-Pop block colours)
+  const TILES = ["--lilac", "--cream", "--mint", "--lime", "--pink", "--coral", "--lilac", "--lime"];
 
   /* ---------- helpers ---------- */
   const $ = (sel, el = document) => el.querySelector(sel);
@@ -56,7 +58,7 @@
     header.innerHTML = `
       <div class="container">
         <a class="brand" href="${root}index.html">
-          <span class="brand-mark" aria-hidden="true">UX</span>${esc(T.siteName)}
+          <span class="brand-mark" aria-hidden="true">i</span>${esc(T.siteName)}
         </a>
         <nav class="nav" aria-label="Main">
           ${links.map(([key, href, label]) =>
@@ -76,7 +78,7 @@
     footer.className = "site-footer";
     footer.innerHTML = `
       <div class="container">
-        <span>${esc(T.footer.mission)}</span>
+        <span><strong>${esc(T.siteName)}</strong> · ${esc(T.footer.mission)}</span>
         <span>${esc(T.footer.hint)}</span>
       </div>`;
     body.append(footer);
@@ -307,7 +309,10 @@
     list.innerHTML = LESSONS.map((l, i) => `
       <li>
         <a class="card${done.has(l.id) ? " is-done" : ""}" href="${lessonHref(l.id)}">
-          <span class="num">${esc(fmt(T.home.lessonN, { n: i + 1 }))}</span>
+          <span class="card-tile" style="background:var(${TILES[i % TILES.length]})">
+            <span class="big" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
+            <span class="num">${esc(fmt(T.home.lessonN, { n: i + 1 }))}</span>
+          </span>
           <h3>${esc(l.title)}</h3>
           <p>${esc(l.summary)}</p>
           <span class="meta"><span>${fmt(T.lesson.minutes, { m: l.minutes })}</span><span class="done-badge">${esc(T.home.done)}</span></span>
