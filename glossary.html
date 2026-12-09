@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI/UX Glossary in plain language: Open UX School</title>
+  <meta name="description" content="Every UI/UX term explained in plain words, with an everyday comparison.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="glossary" data-root="">
+
+<main id="main" class="container section">
+  <div class="hero" style="padding-bottom:0">
+    <span class="eyebrow">Glossary</span>
+    <h1>Design words, in plain language</h1>
+    <p class="lead">
+      Designers use a lot of special words. Here's every one used on this site, with a simple meaning
+      and an everyday comparison. Search, or filter by topic.
+    </p>
+  </div>
+
+  <div class="glossary-tools">
+    <label class="visually-hidden" for="gloss-search">Search the glossary</label>
+    <input class="search" id="gloss-search" type="search" autocomplete="off">
+    <div class="chips" id="gloss-chips" role="group" aria-label="Filter by topic"></div>
+  </div>
+  <p id="gloss-count" aria-live="polite" style="color:var(--ink-soft);font-size:.92rem;margin:0 0 1rem"></p>
+
+  <ul class="gloss-list" id="gloss-list"></ul>
+  <p class="gloss-empty" id="gloss-empty" hidden></p>
+</main>
+
+<script src="assets/i18n/en.js"></script>
+<script src="assets/data/glossary.en.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

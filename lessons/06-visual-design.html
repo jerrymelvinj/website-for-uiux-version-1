@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual design basics: Lesson 6, Open UX School</title>
+  <meta name="description" content="Visual hierarchy, typography, colour, spacing and grids, explained simply.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="lesson" data-lesson="06-visual-design" data-root="../">
+
+<main id="main" class="container lesson-layout">
+  <article class="prose">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#path">Learning path</a> › Lesson 6</nav>
+    <span class="eyebrow" data-lesson-meta></span>
+    <h1>Visual design basics</h1>
+
+    <div class="callout tldr">
+      <div class="callout-title">📌 In one minute</div>
+      <p>Good visual design isn't about decoration. It's about guiding the eye. Five tools do most of the work:
+      <strong>hierarchy, typography, colour, spacing</strong> and <strong>alignment</strong>. Use them
+      consistently and screens feel calm and easy.</p>
+    </div>
+
+    <h2>1. Visual hierarchy: what do I look at first?</h2>
+    <p>
+      <span data-term="visual-hierarchy">Visual hierarchy</span> means making important things stand out and
+      less important things step back. You control it with <strong>size</strong>, <strong>boldness</strong>,
+      <strong>colour</strong> and <strong>position</strong>.
+    </p>
+    <div class="compare">
+      <div aria-label="Example without hierarchy">
+        <h3>Without hierarchy</h3>
+        <p style="margin:0">Order confirmed. Your order #4821 will arrive Tuesday. Track order. Need help? Continue shopping.</p>
+      </div>
+      <div aria-label="Example with hierarchy">
+        <h3>With hierarchy</h3>
+        <p style="margin:0 0 .2rem;font-size:1.35rem;font-weight:800">✅ Order confirmed</p>
+        <p style="margin:0 0 .6rem;color:var(--ink-soft)">Arriving Tuesday · Order #4821</p>
+        <span class="btn btn-primary" style="min-height:0;padding:.45rem 1rem;font-size:.9rem">Track order</span>
+      </div>
+    </div>
+    <p>
+      Same words, but the second one is understood in two seconds. The main button is a
+      <span data-term="cta">call to action</span>, and there should usually be just one main one per screen.
+    </p>
+
+    <h2>2. Typography: words people can actually read</h2>
+    <p>
+      <span data-term="typography">Typography</span> is how text is styled and arranged. Most of what we design is
+      words, so this matters a lot.
+    </p>
+    <ul>
+      <li><strong>Use one or two <span data-term="typeface">typefaces</span></strong>, not five.</li>
+      <li><strong>Body text around 16px or larger</strong> on screens. Small text tires the eyes.</li>
+      <li><strong>Comfortable line length:</strong> roughly 45–75 characters per line, like this paragraph.</li>
+      <li><strong>Generous line spacing:</strong> about 1.4–1.6 times the text size.</li>
+      <li><strong>Choose fonts that support your language.</strong> Tamil, Hindi and Arabic scripts need fonts designed for them.</li>
+    </ul>
+
+    <h2>3. Colour: a few colours, each with a job</h2>
+    <p>
+      A <span data-term="colour-palette">colour palette</span> is the small set of colours a product uses.
+      A simple, reliable recipe:
+    </p>
+    <figure class="figure">
+      <div style="display:flex;flex-wrap:wrap;gap:.75rem">
+        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--accent)"></div><small><strong>Primary</strong>: main actions</small></div>
+        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--bg);border:1px solid var(--line)"></div><small><strong>Background</strong>: calm base</small></div>
+        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--ink)"></div><small><strong>Text</strong>: high contrast</small></div>
+        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:var(--good)"></div><small><strong>Success</strong>: done, saved</small></div>
+        <div style="flex:1 1 110px"><div style="height:56px;border-radius:10px;background:#c8372d"></div><small><strong>Error</strong>: problems</small></div>
+      </div>
+      <figcaption>This site's own palette. Each colour has one clear purpose.</figcaption>
+    </figure>
+    <p>
+      Make sure text has enough <span data-term="contrast">contrast</span> with its background. Light grey text
+      on white may look elegant, but many people can't read it, especially outdoors on a phone.
+    </p>
+    <p>
+      Also remember that colour means different things in different cultures, and some people have
+      <span data-term="colour-blindness">colour blindness</span>. Never use colour as the <em>only</em> signal; add
+      an icon or words too.
+    </p>
+
+    <h2>4. Spacing: let it breathe</h2>
+    <p>
+      <span data-term="white-space">White space</span> is the empty space between things. Beginners try to fill
+      every gap; experienced designers protect the gaps. Space groups related items together, a principle
+      called <span data-term="proximity">proximity</span>.
+    </p>
+    <div class="callout analogy">
+      <div class="callout-title">🎵 Think of it like this</div>
+      <p>White space is like the pauses in music. Without pauses, there's no rhythm, just noise.</p>
+    </div>
+
+    <h2>5. Alignment and grids: invisible order</h2>
+    <p>
+      When things line up, a screen looks trustworthy and is easier to scan. Designers use a
+      <span data-term="grid">grid</span> (invisible columns) to keep <span data-term="alignment">alignment</span>
+      consistent. Grids also help layouts adapt to different screen sizes, which is called
+      <span data-term="responsive">responsive design</span>.
+    </p>
+
+    <h2>The secret ingredient: consistency</h2>
+    <p>
+      If a blue underlined word is a link on one page, it should be a link everywhere. If “Save” is green on one
+      screen, it shouldn't be red on another. <span data-term="consistency">Consistency</span> means people learn once.
+      Bigger teams keep this consistent with a <span data-term="design-system">design system</span>: a shared
+      library of colours, fonts and components.
+    </p>
+
+    <div class="callout try">
+      <div class="callout-title">✏️ Try it: the squint test (5 minutes)</div>
+      <p>Open any website or app, hold your phone at arm's length and <strong>squint</strong> until it's blurry.</p>
+      <ul>
+        <li>What stands out first? Is it the most important thing?</li>
+        <li>Can you see clear groups, or is it one big blob?</li>
+      </ul>
+      <p>If the wrong thing stands out, the hierarchy needs work. Designers really do this!</p>
+    </div>
+
+    <form class="quiz" data-answer="c">
+      <h2>Quick check</h2>
+      <fieldset>
+        <legend>A form shows errors <em>only</em> by turning the field border red. What's the problem?</legend>
+        <label><input type="radio" name="q6" value="a"> <span>Red is an ugly colour.</span></label>
+        <label><input type="radio" name="q6" value="b"> <span>The border should be thicker.</span></label>
+        <label><input type="radio" name="q6" value="c"> <span>People who can't see red clearly won't notice. Add an icon and a written message too.</span></label>
+      </fieldset>
+      <button class="btn btn-primary" type="submit">Check my answer</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <p class="quiz-explain" hidden>Never rely on colour alone. A message like “⚠️ Please enter a 10-digit phone number” helps everyone.</p>
+    </form>
+
+    <div class="complete-row" id="complete-row"></div>
+    <nav class="lesson-footer" id="lesson-nav" aria-label="Lesson navigation"></nav>
+  </article>
+  <aside class="lesson-aside" id="lesson-aside"></aside>
+</main>
+
+<script src="../assets/i18n/en.js"></script>
+<script src="../assets/data/glossary.en.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

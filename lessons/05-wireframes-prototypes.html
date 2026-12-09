@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sketches, wireframes and prototypes: Lesson 5, Open UX School</title>
+  <meta name="description" content="Sketches, wireframes, mockups and prototypes, and when to use each.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="lesson" data-lesson="05-wireframes-prototypes" data-root="../">
+
+<main id="main" class="container lesson-layout">
+  <article class="prose">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#path">Learning path</a> › Lesson 5</nav>
+    <span class="eyebrow" data-lesson-meta></span>
+    <h1>Sketches, wireframes and prototypes</h1>
+
+    <div class="callout tldr">
+      <div class="callout-title">📌 In one minute</div>
+      <p>Designers go from rough to polished in steps: <strong>sketch → wireframe → mockup → prototype</strong>.
+      Starting rough is on purpose. It's cheap to change a pencil line, and expensive to change finished code.</p>
+    </div>
+
+    <h2>Why not design the final screen straight away?</h2>
+    <p>
+      Because your first idea is rarely your best one. If you spend three days making a screen beautiful,
+      you'll be emotionally attached to it, even if it's wrong. Rough work keeps everyone focused on
+      <em>does this make sense?</em> instead of <em>do I like this blue?</em>
+    </p>
+
+    <h2>The four stages</h2>
+
+    <h3>1. Sketch</h3>
+    <p>
+      A <span data-term="sketch">sketch</span> is pen on paper: boxes, lines, scribbles. It takes minutes. Draw
+      five different versions of a screen before choosing one.
+    </p>
+
+    <h3>2. Wireframe</h3>
+    <p>
+      A <span data-term="wireframe">wireframe</span> is a cleaner layout, usually grey boxes, showing
+      <em>what goes where</em>: header, image, text, button. No colours, no real photos. Wireframes are
+      <span data-term="low-fi">low-fidelity</span>, meaning simple on purpose.
+    </p>
+
+    <figure class="figure">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem">
+        <svg viewBox="0 0 200 320" role="img" aria-labelledby="wf1" style="width:100%;max-width:220px;justify-self:center;color:var(--ink)">
+          <title id="wf1">Wireframe of a recipe app screen: grey boxes for header, image, title lines and a button.</title>
+          <rect x="1" y="1" width="198" height="318" rx="18" fill="var(--surface)" stroke="currentColor" stroke-opacity=".4"/>
+          <g fill="currentColor" opacity=".18">
+            <rect x="16" y="18" width="80" height="12" rx="3"/><rect x="160" y="16" width="24" height="16" rx="4"/>
+            <rect x="16" y="46" width="168" height="110" rx="8"/>
+            <rect x="16" y="170" width="140" height="14" rx="3"/>
+            <rect x="16" y="194" width="168" height="8" rx="3"/><rect x="16" y="208" width="150" height="8" rx="3"/><rect x="16" y="222" width="110" height="8" rx="3"/>
+          </g>
+          <line x1="16" y1="46" x2="184" y2="156" stroke="currentColor" opacity=".25"/><line x1="184" y1="46" x2="16" y2="156" stroke="currentColor" opacity=".25"/>
+          <rect x="16" y="262" width="168" height="38" rx="19" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="2"/>
+          <text x="100" y="286" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="currentColor" opacity=".6">BUTTON</text>
+        </svg>
+        <svg viewBox="0 0 200 320" role="img" aria-labelledby="wf2" style="width:100%;max-width:220px;justify-self:center">
+          <title id="wf2">The same screen as a high-fidelity mockup with colour, a food image, a real title and a coloured button.</title>
+          <rect x="1" y="1" width="198" height="318" rx="18" fill="var(--surface)" stroke="var(--line)"/>
+          <text x="16" y="29" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="var(--accent)">Rasoi</text>
+          <circle cx="172" cy="24" r="9" fill="var(--accent-soft)"/>
+          <rect x="16" y="46" width="168" height="110" rx="10" fill="#f6c453"/>
+          <circle cx="100" cy="101" r="38" fill="#fff4d6"/><circle cx="100" cy="101" r="26" fill="#e8673c"/><circle cx="88" cy="92" r="5" fill="#2f8f5b"/><circle cx="110" cy="108" r="5" fill="#2f8f5b"/>
+          <text x="16" y="182" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="var(--ink)">Tomato Rasam</text>
+          <text x="16" y="202" font-family="system-ui,sans-serif" font-size="10.5" fill="var(--ink-soft)">Tangy, peppery, comforting.</text>
+          <text x="16" y="218" font-family="system-ui,sans-serif" font-size="10.5" fill="var(--ink-soft)">Ready in 20 min · Serves 4</text>
+          <rect x="16" y="262" width="168" height="38" rx="19" fill="var(--accent)"/>
+          <text x="100" y="286" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="var(--accent-ink)">Start cooking</text>
+        </svg>
+      </div>
+      <figcaption>Left: a wireframe (structure only). Right: the same screen as a mockup (looks real). The layout didn't change; only the polish did.</figcaption>
+    </figure>
+
+    <h3>3. Mockup</h3>
+    <p>
+      A <span data-term="mockup">mockup</span> adds the real look: colours, fonts, images, actual text.
+      It's <span data-term="high-fi">high-fidelity</span>, close to the final product, but it's still just a picture.
+    </p>
+
+    <h3>4. Prototype</h3>
+    <p>
+      A <span data-term="prototype">prototype</span> is something you can <em>interact with</em>: tap a button and
+      go to the next screen. It can be paper screens you swap by hand, or a realistic clickable version made in a
+      <span data-term="design-tool">design tool like Figma</span>. Prototypes exist so you can
+      test ideas with people <em>before</em> anyone writes code.
+    </p>
+
+    <div class="callout analogy">
+      <div class="callout-title">🏠 The house comparison</div>
+      <ul style="margin:0">
+        <li><strong>Sketch</strong> = a napkin drawing of your dream house</li>
+        <li><strong>Wireframe</strong> = the architect's floor plan</li>
+        <li><strong>Mockup</strong> = a 3D picture with paint and furniture</li>
+        <li><strong>Prototype</strong> = a model flat you can walk through</li>
+      </ul>
+    </div>
+
+    <h2>Which one should I use?</h2>
+    <div class="compare">
+      <div>
+        <h3>Early: rough is right</h3>
+        <ul>
+          <li>Exploring many ideas</li>
+          <li>Agreeing on structure and flow</li>
+          <li>Quick tests with paper prototypes</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Later: polish pays off</h3>
+        <ul>
+          <li>Testing visual details and wording</li>
+          <li>Showing <span data-term="stakeholder">stakeholders</span> the final direction</li>
+          <li>The <span data-term="handoff">handoff</span> to developers</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Build with blocks</h2>
+    <p>
+      As designs grow, designers reuse the same pieces: a button, a card, a search bar. Each reusable piece is a
+      <span data-term="component">component</span>. You'll meet these again when we talk about design systems.
+    </p>
+
+    <div class="callout try">
+      <div class="callout-title">✏️ Try it: Crazy 8s (10 minutes)</div>
+      <p>Fold an A4 sheet into 8 boxes. Set a timer for 8 minutes. Sketch <strong>8 different versions</strong> of a
+        “home screen for a neighbourhood library app”, one per minute. Messy is perfect.</p>
+      <p>Then pick your best one and redraw it neatly as a wireframe with labelled boxes.</p>
+    </div>
+
+    <form class="quiz" data-answer="a">
+      <h2>Quick check</h2>
+      <fieldset>
+        <legend>What's the main difference between a mockup and a prototype?</legend>
+        <label><input type="radio" name="q5" value="a"> <span>A prototype can be clicked or interacted with; a mockup is a static picture.</span></label>
+        <label><input type="radio" name="q5" value="b"> <span>A mockup is always made on paper.</span></label>
+        <label><input type="radio" name="q5" value="c"> <span>They are exactly the same thing.</span></label>
+      </fieldset>
+      <button class="btn btn-primary" type="submit">Check my answer</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <p class="quiz-explain" hidden>Mockups show how it will look. Prototypes let you try how it will work. Prototypes can even be on paper!</p>
+    </form>
+
+    <div class="complete-row" id="complete-row"></div>
+    <nav class="lesson-footer" id="lesson-nav" aria-label="Lesson navigation"></nav>
+  </article>
+  <aside class="lesson-aside" id="lesson-aside"></aside>
+</main>
+
+<script src="../assets/i18n/en.js"></script>
+<script src="../assets/data/glossary.en.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

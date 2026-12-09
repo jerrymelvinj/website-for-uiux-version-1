@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Designing for everyone: Lesson 8, Open UX School</title>
+  <meta name="description" content="Accessibility and inclusive design explained simply.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="lesson" data-lesson="08-accessibility" data-root="../">
+
+<main id="main" class="container lesson-layout">
+  <article class="prose">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#path">Learning path</a> › Lesson 8</nav>
+    <span class="eyebrow" data-lesson-meta></span>
+    <h1>Designing for everyone</h1>
+
+    <div class="callout tldr">
+      <div class="callout-title">📌 In one minute</div>
+      <p><strong>Accessibility</strong> means people with disabilities can use what you design. <strong>Inclusive design</strong>
+      goes further: designing for the full range of people. It's the right thing to do, it's increasingly the law,
+      and it makes products better for <em>everyone</em>.</p>
+    </div>
+
+    <h2>Disability is more common than you think</h2>
+    <p>
+      The World Health Organization estimates that about <strong>1 in 6 people</strong> worldwide lives with a
+      significant disability. And almost everyone has a <em>temporary</em> or <em>situational</em> limitation at some point:
+    </p>
+    <div class="compare">
+      <div><h3>Permanent</h3><p>Someone who is blind, or has one arm.</p></div>
+      <div><h3>Temporary</h3><p>A broken wrist, an eye infection.</p></div>
+      <div><h3>Situational</h3><p>Holding a baby in one arm, bright sunlight on your screen, a noisy bus.</p></div>
+    </div>
+    <p>Design for the permanent case, and you help all three. That's the core of
+      <span data-term="inclusive-design">inclusive design</span>.</p>
+
+    <div class="callout analogy">
+      <div class="callout-title">♿ The ramp comparison</div>
+      <p>Ramps were built for wheelchair users. Now they're used by parents with prams, travellers with suitcases,
+        and delivery workers with trolleys. Accessible design helps far more people than you planned for.
+        (This is sometimes called the “curb-cut effect”.)</p>
+    </div>
+
+    <h2>How people use screens differently</h2>
+    <ul>
+      <li><strong>Blind users</strong> use a <span data-term="screen-reader">screen reader</span>, which reads the screen aloud.
+        Images need <span data-term="alt-text">alt text</span>, a short description, or they're invisible.</li>
+      <li><strong>People with low vision</strong> zoom in a lot and need strong <span data-term="contrast">contrast</span>.</li>
+      <li><strong>People who can't use a mouse</strong> navigate with a keyboard (Tab key) or switches. Everything must be reachable that way.</li>
+      <li><strong>Deaf and hard-of-hearing people</strong> need captions on videos.</li>
+      <li><strong>People with cognitive or learning differences</strong> benefit from simple words, clear steps and no time pressure.</li>
+    </ul>
+
+    <h2>The rulebook: WCAG</h2>
+    <p>
+      The international standard is <span data-term="wcag">WCAG</span> (Web Content Accessibility Guidelines).
+      Most organisations aim for level <strong>AA</strong>. Many countries now require it for public-sector sites, and
+      laws like the European Accessibility Act (in force since June 2025) extend accessibility requirements to many
+      private products too.
+    </p>
+    <p>WCAG is built around four simple ideas. Content must be:</p>
+    <ol class="steps">
+      <li><strong>Perceivable:</strong> people can see or hear it (alt text, captions, contrast).</li>
+      <li><strong>Operable:</strong> people can use it (keyboard works, big enough buttons, no time traps).</li>
+      <li><strong>Understandable:</strong> people can make sense of it (plain words, clear errors, predictable).</li>
+      <li><strong>Robust:</strong> it works with different devices and assistive tools.</li>
+    </ol>
+
+    <h2>A beginner's accessibility checklist</h2>
+    <ul>
+      <li>☐ Text is easy to read against its background (strong contrast).</li>
+      <li>☐ Body text is at least 16px and can be zoomed to 200%.</li>
+      <li>☐ Every meaningful image has alt text.</li>
+      <li>☐ Colour is never the only way information is shown.</li>
+      <li>☐ Buttons and links have clear labels (“Download invoice”, not “Click here”).</li>
+      <li>☐ <span data-term="touch-target">Touch targets</span> are at least about 44×44 pixels.</li>
+      <li>☐ You can use the whole page with only the keyboard, and you can see where focus is.</li>
+      <li>☐ Videos have captions.</li>
+      <li>☐ Forms have visible labels (not just placeholder text) and helpful error messages.</li>
+      <li>☐ Language is simple. Explain jargon, like the ⓘ cards here.</li>
+    </ul>
+
+    <h2>Design with responsibility</h2>
+    <p>
+      Inclusive design is part of a bigger idea: <span data-term="ethics">design ethics</span>. Designers shape how
+      millions of people spend their time and money. Avoid <span data-term="dark-pattern">dark patterns</span>, the
+      tricks that push people into things they didn't intend, like hidden charges, pre-ticked boxes, or a
+      “cancel subscription” button hidden five screens deep.
+    </p>
+    <p>
+      Great design respects people. That's what this whole course has been about.
+    </p>
+
+    <div class="callout try">
+      <div class="callout-title">✏️ Try it: experience it yourself (15 minutes)</div>
+      <ol>
+        <li><strong>Keyboard only:</strong> unplug your mouse (or don't touch it) and try to use a website with just <kbd>Tab</kbd>, <kbd>Enter</kbd> and arrow keys. Try it on this site!</li>
+        <li><strong>Screen reader:</strong> turn on TalkBack (Android) or VoiceOver (iPhone) for 2 minutes and try to open one app. Turn it off the same way you turned it on.</li>
+        <li><strong>Sunlight test:</strong> use your phone outdoors at low brightness. Which apps become unreadable?</li>
+      </ol>
+    </div>
+
+    <form class="quiz" data-answer="a">
+      <h2>Quick check</h2>
+      <fieldset>
+        <legend>Who benefits from video captions?</legend>
+        <label><input type="radio" name="q8" value="a"> <span>Deaf people, people in noisy places, people learning the language, and people watching on mute. Lots of people!</span></label>
+        <label><input type="radio" name="q8" value="b"> <span>Only Deaf people.</span></label>
+        <label><input type="radio" name="q8" value="c"> <span>No one; captions distract from the video.</span></label>
+      </fieldset>
+      <button class="btn btn-primary" type="submit">Check my answer</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <p class="quiz-explain" hidden>Designing for a permanent disability helps people with temporary and situational ones too. That's inclusive design.</p>
+    </form>
+
+    <div class="callout tldr">
+      <div class="callout-title">🎓 You've reached the end of the path</div>
+      <p>You now understand the language and the process designers use. Next steps: browse the
+        <a href="../glossary.html">glossary</a> to revise, read <a href="../ux-today.html">UX today</a> to see where the
+        field is heading, and, most importantly, <strong>redesign one small thing in your life</strong> using
+        what you learned. Then teach it to someone else.</p>
+    </div>
+
+    <div class="complete-row" id="complete-row"></div>
+    <nav class="lesson-footer" id="lesson-nav" aria-label="Lesson navigation"></nav>
+  </article>
+  <aside class="lesson-aside" id="lesson-aside"></aside>
+</main>
+
+<script src="../assets/i18n/en.js"></script>
+<script src="../assets/data/glossary.en.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

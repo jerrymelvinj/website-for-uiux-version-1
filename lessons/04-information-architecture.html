@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organising information: Lesson 4, Open UX School</title>
+  <meta name="description" content="Information architecture, navigation and user flows explained simply.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="lesson" data-lesson="04-information-architecture" data-root="../">
+
+<main id="main" class="container lesson-layout">
+  <article class="prose">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#path">Learning path</a> › Lesson 4</nav>
+    <span class="eyebrow" data-lesson-meta></span>
+    <h1>Organising information</h1>
+
+    <div class="callout tldr">
+      <div class="callout-title">📌 In one minute</div>
+      <p>People can't use what they can't find. <strong>Information architecture</strong> is how you group and
+      label content. <strong>Navigation</strong> is how people move around it. A <strong>user flow</strong> maps
+      the steps to finish one task. Get these right and a product feels obvious.</p>
+    </div>
+
+    <h2>The supermarket problem</h2>
+    <p>
+      Walk into a well-organised supermarket and you can find rice without asking anyone. Dairy is together,
+      snacks are together, and big signs hang above each aisle. Now imagine a shop where items are placed in
+      the order they were delivered. Same products, but useless.
+    </p>
+    <p>
+      Websites and apps face the same challenge. The skill of organising content so it makes sense to people
+      is called <span data-term="ia">information architecture</span>, or IA for short.
+    </p>
+
+    <h2>Three questions IA answers</h2>
+    <ol class="steps">
+      <li><strong>Where am I?</strong> Page titles, highlighted menu items, <span data-term="breadcrumb">breadcrumbs</span>.</li>
+      <li><strong>What's here?</strong> Clear headings and groups.</li>
+      <li><strong>Where can I go?</strong> Obvious <span data-term="navigation">navigation</span> and links.</li>
+    </ol>
+    <p>Look at the top of this page: “Learning path › Lesson 4” is a breadcrumb answering “where am I?”</p>
+
+    <h2>Use your users' words, not yours</h2>
+    <p>
+      A company might call a section “Remittance Solutions”. Users just want to “Send money”. Labels must
+      match the user's <span data-term="mental-model">mental model</span>, the way they already think about things.
+    </p>
+    <p>
+      How do you find out how users think? One classic method is <span data-term="card-sorting">card sorting</span>:
+      write each topic on a card and ask people to group them in ways that make sense to them. Patterns quickly appear.
+    </p>
+
+    <h2>The sitemap: a family tree for your product</h2>
+    <p>A <span data-term="sitemap">sitemap</span> shows every page and how it connects.</p>
+
+    <figure class="figure">
+      <svg viewBox="0 0 600 210" role="img" aria-labelledby="sm-title sm-desc" style="width:100%;color:var(--ink)">
+        <title id="sm-title">Example sitemap for a small clinic website</title>
+        <desc id="sm-desc">Home at the top, connected to four sections: Book appointment, Doctors, Services, Contact. Doctors and Services each have child pages.</desc>
+        <g stroke="currentColor" opacity=".35" fill="none" stroke-width="1.5">
+          <path d="M300 48 V70 H75 V92 M300 70 H225 V92 M300 70 H375 V92 M300 70 H525 V92"/>
+          <path d="M225 128 V150 H185 V165 M225 150 H265 V165 M375 128 V150 H335 V165 M375 150 H415 V165"/>
+        </g>
+        <g font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">
+          <rect x="245" y="14" width="110" height="34" rx="8" fill="var(--accent)"/>
+          <text x="300" y="36" fill="var(--accent-ink)" font-weight="700">Home</text>
+          <g fill="var(--accent-soft)" stroke="var(--accent)">
+            <rect x="10" y="92" width="130" height="36" rx="8"/><rect x="165" y="92" width="120" height="36" rx="8"/>
+            <rect x="315" y="92" width="120" height="36" rx="8"/><rect x="465" y="92" width="120" height="36" rx="8"/>
+          </g>
+          <g fill="currentColor">
+            <text x="75" y="115">Book appointment</text><text x="225" y="115">Doctors</text>
+            <text x="375" y="115">Services</text><text x="525" y="115">Contact</text>
+          </g>
+          <g fill="var(--surface-2)" stroke="currentColor" stroke-opacity=".25">
+            <rect x="150" y="165" width="70" height="30" rx="6"/><rect x="230" y="165" width="70" height="30" rx="6"/>
+            <rect x="300" y="165" width="70" height="30" rx="6"/><rect x="380" y="165" width="70" height="30" rx="6"/>
+          </g>
+          <g fill="currentColor" font-size="12">
+            <text x="185" y="185">Dr. Rao</text><text x="265" y="185">Dr. Iyer</text>
+            <text x="335" y="185">Dental</text><text x="415" y="185">Eye care</text>
+          </g>
+        </g>
+      </svg>
+      <figcaption>A simple sitemap. Notice “Book appointment” is at the top level, because it's what most visitors come for.</figcaption>
+    </figure>
+
+    <h2>User flows: the path to “done”</h2>
+    <p>
+      While a sitemap shows the whole product, a <span data-term="user-flow">user flow</span> zooms in on
+      <em>one task</em>, step by step, including decisions along the way.
+    </p>
+    <p><strong>Example: booking a clinic appointment</strong></p>
+    <ol class="steps">
+      <li>Open site → tap “Book appointment”</li>
+      <li>Choose doctor or “any available”</li>
+      <li>Pick date and time. <em>No slots? → show the next available day</em></li>
+      <li>Enter name and phone number</li>
+      <li>Confirm → see confirmation + SMS</li>
+    </ol>
+    <p>
+      The straight route where nothing goes wrong is the <span data-term="happy-path">happy path</span>.
+      Good designers also plan for the <span data-term="edge-case">edge cases</span>: no slots left, a wrong phone
+      number, the internet dropping mid-booking.
+    </p>
+
+    <div class="callout analogy">
+      <div class="callout-title">🗺️ Think of it like this</div>
+      <p>The sitemap is the <strong>map of the whole city</strong>. A user flow is the <strong>directions from your home to the hospital</strong>.</p>
+    </div>
+
+    <h2>Fewer steps, less friction</h2>
+    <p>
+      Every extra step, field or decision adds <span data-term="friction">friction</span> and asks more of a
+      person's brain (designers call this <span data-term="cognitive-load">cognitive load</span>). When you map
+      a flow, ask of every step: <em>is this really needed? Can we do it for them?</em>
+    </p>
+
+    <div class="callout try">
+      <div class="callout-title">✏️ Try it (15 minutes)</div>
+      <p>Choose any app on your phone, like a payment or shopping app.</p>
+      <ol>
+        <li>Draw its main sections as a mini sitemap (just boxes and lines).</li>
+        <li>Pick one task (e.g. “add money to wallet”) and write each step as a numbered list.</li>
+        <li>Mark any step that felt unnecessary or confusing with a ⚠️.</li>
+      </ol>
+    </div>
+
+    <form class="quiz" data-answer="b">
+      <h2>Quick check</h2>
+      <fieldset>
+        <legend>A bank's menu says “Remittance Solutions”, but users keep searching for “send money”. What's the best fix?</legend>
+        <label><input type="radio" name="q4" value="a"> <span>Add a tutorial explaining what “remittance” means.</span></label>
+        <label><input type="radio" name="q4" value="b"> <span>Rename the menu item to match the words users already use.</span></label>
+        <label><input type="radio" name="q4" value="c"> <span>Make the menu item bigger and red.</span></label>
+      </fieldset>
+      <button class="btn btn-primary" type="submit">Check my answer</button>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <p class="quiz-explain" hidden>Labels should match users' mental models. Teaching people your jargon is much harder than simply using their words.</p>
+    </form>
+
+    <div class="complete-row" id="complete-row"></div>
+    <nav class="lesson-footer" id="lesson-nav" aria-label="Lesson navigation"></nav>
+  </article>
+  <aside class="lesson-aside" id="lesson-aside"></aside>
+</main>
+
+<script src="../assets/i18n/en.js"></script>
+<script src="../assets/data/glossary.en.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
